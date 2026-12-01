@@ -73,6 +73,14 @@ sites:
     slug: dialogo-diario-worker
     url: https://dialogo-diario.mutirao.app/api/workerz
     maxResponseTime: 10000
+  - name: Bressansz English Academy · Site e API
+    slug: bressansz-api
+    url: https://bressanszenglish.com/api/readyz
+    maxResponseTime: 10000
+  - name: Bressansz English Academy · Tarefas em segundo plano
+    slug: bressansz-worker
+    url: https://bressanszenglish.com/api/workerz
+    maxResponseTime: 10000
 
 # Incidente que se resolve em menos de 15 minutos some do histórico (padrão do Upptime).
 skipDeleteIssues: false
