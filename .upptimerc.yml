@@ -67,11 +67,11 @@ sites:
     maxResponseTime: 10000
   - name: Diálogo Diário · Site e API
     slug: dialogo-diario-api
-    url: https://dialogo-diario.mutirao.app/api/readyz
+    url: https://dialogo-diario.bressanszenglish.com/api/readyz
     maxResponseTime: 10000
   - name: Diálogo Diário · Tarefas em segundo plano
     slug: dialogo-diario-worker
-    url: https://dialogo-diario.mutirao.app/api/workerz
+    url: https://dialogo-diario.bressanszenglish.com/api/workerz
     maxResponseTime: 10000
   - name: Bressansz English Academy · Site e API
     slug: bressansz-api
